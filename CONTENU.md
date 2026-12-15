@@ -104,6 +104,8 @@ Les champs `À COMPLÉTER` sont optionnels mais rendront le site plus convaincan
 ## Projets personnels
 
 - **Portfolio** (affiché, projet phare) : Astro 7, TypeScript strict, Tailwind CSS 4, CI GitHub Actions, déploiement Vercel, Lighthouse 100. Dépôt public : https://github.com/CraskyFr/portfolio
+- **Plan technique** (affiché) : éditeur de plans de rénovation dans le navigateur (reconnaissance des murs et de l'échelle sur un plan PDF ou image, électricité, plomberie, chauffage, schéma unifilaire, élévations, métré et devis). TypeScript, Vite, Konva, PDF.js. En ligne : https://plan.paulbodin.fr, dépôt : https://github.com/CraskyFr/PlanTechnique
+- **Mon prochain bus** (affiché) : application web installable, horaires en données ouvertes (GTFS) croisés avec le temps réel (GTFS-RT), carte des bus, hors ligne. Dépôt : https://github.com/CraskyFr/bus. **Ne jamais indiquer le trajet ni les arrêts** (ni de lien vers le site en ligne).
 - *À venir, quand ils seront aboutis et publics :*
 - **CraskyApi** : API REST d'inventaire CS2 (Spring Boot 3, Java 24, OpenAPI-first, PostgreSQL, Docker)
 - **CraskyUI** : interface Angular 20 pour CraskyApi

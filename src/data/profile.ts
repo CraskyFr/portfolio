@@ -1,4 +1,5 @@
 import type { ImageMetadata } from 'astro';
+import planTechniqueShot from '../assets/projects/plan-technique.png';
 import portfolioShot from '../assets/projects/portfolio.png';
 
 export const about = [
@@ -83,6 +84,8 @@ export const projects: {
   description: string;
   stack: string[];
   url?: string;
+  /** Version en ligne du projet. */
+  demo?: string;
   /** Capture réelle du projet (jamais d'illustration générique). */
   image?: ImageMetadata;
   imageAlt?: string;
@@ -95,5 +98,30 @@ export const projects: {
     url: 'https://github.com/CraskyFr/portfolio',
     image: portfolioShot,
     imageAlt: "Capture de l'accueil du portfolio : nom, titre, accroche et photo",
+  },
+  {
+    name: 'Plan technique',
+    description:
+      "Éditeur de plans pour une rénovation, dans le navigateur : il reconnaît les murs, les portes et l'échelle d'un plan importé en PDF ou en image, puis on y dessine l'électricité, la plomberie et le chauffage. Il produit le schéma unifilaire, les élévations des murs, le métré et le devis.",
+    stack: ['TypeScript', 'Vite', 'Konva', 'PDF.js', 'Vercel Blob'],
+    url: 'https://github.com/CraskyFr/PlanTechnique',
+    demo: 'https://plan.paulbodin.fr',
+    image: planTechniqueShot,
+    imageAlt:
+      'Capture de Plan technique : plan d’un rez-de-chaussée avec prises, éclairage, eau et chauffage, et sa légende',
+  },
+  {
+    name: 'Mon prochain bus',
+    description:
+      "Application web installable qui donne le prochain bus d'un trajet quotidien. Elle croise les horaires publiés en données ouvertes (GTFS) avec le temps réel (GTFS-RT) pour afficher retards, annulations, perturbations et position des bus sur une carte, et reste utilisable hors ligne.",
+    stack: [
+      'JavaScript',
+      'GTFS / GTFS-RT',
+      'Fonctions Vercel',
+      'Leaflet',
+      'Python',
+      'GitHub Actions',
+    ],
+    url: 'https://github.com/CraskyFr/bus',
   },
 ];
