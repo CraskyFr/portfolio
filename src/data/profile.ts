@@ -1,4 +1,5 @@
 import type { ImageMetadata } from 'astro';
+import planTechniqueShot from '../assets/projects/plan-technique.png';
 import portfolioShot from '../assets/projects/portfolio.png';
 
 export const about = [
@@ -105,6 +106,9 @@ export const projects: {
     stack: ['TypeScript', 'Vite', 'Konva', 'PDF.js', 'Vercel Blob'],
     url: 'https://github.com/CraskyFr/PlanTechnique',
     demo: 'https://plan.paulbodin.fr',
+    image: planTechniqueShot,
+    imageAlt:
+      'Capture de Plan technique : plan d’un rez-de-chaussée avec prises, éclairage, eau et chauffage, et sa légende',
   },
   {
     name: 'Mon prochain bus',
