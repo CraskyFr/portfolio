@@ -161,7 +161,10 @@ const contactLinks = [
       {projects.map((project) => (
         <li
           data-reveal
-          class="border-border bg-surface card-lift grid overflow-hidden rounded-lg border sm:grid-cols-2"
+          class:list={[
+            'border-border bg-surface card-lift grid overflow-hidden rounded-lg border',
+            project.image && 'sm:grid-cols-2',
+          ]}
         >
           {project.image && (
             <Image
@@ -181,18 +184,32 @@ const contactLinks = [
                 </li>
               ))}
             </ul>
-            {project.url && (
-              <a
-                href={project.url}
-                target="_blank"
-                rel="noopener"
-                class="text-accent mt-5 inline-flex items-center gap-2 self-start text-sm font-medium hover:underline"
-              >
-                <Icon name="github" class="size-4" />
-                Voir le code sur GitHub
-                <span class="sr-only"> : {project.name} (nouvel onglet)</span>
-              </a>
-            )}
+            <div class="mt-5 flex flex-wrap gap-x-6 gap-y-2">
+              {project.demo && (
+                <a
+                  href={project.demo}
+                  target="_blank"
+                  rel="noopener"
+                  class="text-accent inline-flex items-center gap-2 text-sm font-medium hover:underline"
+                >
+                  <Icon name="expand" class="size-4" />
+                  Voir le projet en ligne
+                  <span class="sr-only"> : {project.name} (nouvel onglet)</span>
+                </a>
+              )}
+              {project.url && (
+                <a
+                  href={project.url}
+                  target="_blank"
+                  rel="noopener"
+                  class="text-accent inline-flex items-center gap-2 text-sm font-medium hover:underline"
+                >
+                  <Icon name="github" class="size-4" />
+                  Voir le code sur GitHub
+                  <span class="sr-only"> : {project.name} (nouvel onglet)</span>
+                </a>
+              )}
+            </div>
           </div>
         </li>
       ))}
